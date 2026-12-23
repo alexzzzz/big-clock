@@ -5,7 +5,7 @@ seven-segment mono font, sized to fill the display, with a blinking colon.
 
 ![Big Clock showing 15:13 in light blue on a black screen](docs/images/preview.png)
 
-Screenshot from a Xiaomi M2101K7BNY.
+Screenshot from a phone.
 
 ## Features
 
