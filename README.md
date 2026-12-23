@@ -3,7 +3,9 @@
 A fullscreen Android digital clock. One screen, nothing else: `HH:MM` in a
 seven-segment mono font, sized to fill the display, with a blinking colon.
 
-![preview](docs/images/preview.png)
+![Big Clock showing 15:13 in light blue on a black screen](docs/images/preview.png)
+
+Screenshot from a Xiaomi M2101K7BNY.
 
 ## Features
 
